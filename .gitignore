@@ -1,0 +1,13 @@
+# Engagement target list — private, not for public consumption
+engage-list.md
+
+# Performance CSV — private metrics
+performance.csv
+
+# Daily content folders — content lives on LinkedIn; this repo is for the system
+2026-*/
+2027-*/
+
+# OS
+.DS_Store
+Thumbs.db
